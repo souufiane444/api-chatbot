@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="chat-app">
+        <header class="chat-header">
+            <h1>Assistant Restaurant</h1>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite"></section>
+        <form id="chat-form" class="chat-form">
+            <input
+            id="champ-texte"
+            type="text"
+            placeholder="Ecris ta question..."
+            autocomplete="off"
+            />
+            <button id="btn-envoyer" type="submit">Envoyer</button>
+        </form>
+    </main>
+    <template id="tpl-bulle">
+        <div class="bulle"></div>
+    </template>
+    <script src="script.js"></script>
+</body>
+</html>
